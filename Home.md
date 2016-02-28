@@ -11,7 +11,7 @@
 * Open up Netbeans and create a new project.
 * Choose category "Java" and project "Java Project with Existing Sources".
 * Click "Next".
-* Name your project and set the folder of it.
+* Name your project and set the folder of it to be the extracted "the-new-home" directory.
 * Click "Next".
 * Click "Add folder" and browse for the location where you have extracted the downloaded zip file, and choose the "src" folder.
 * On the next page you have to include all the files that Netbeans shows to you.
