@@ -24,4 +24,4 @@
 * Then click on "Add JAR/Folder" button again,
 * and inside of libs folder go into lwjgl-2.9.3/jar, and add lwjgl.jar and lwjgl_util.jar files.
 * For the last step, go to category "Run" on the left side,
-* and write this line to VM Options: `-Djava.library.path="path/to/natives"`, where _"path/to/natives"_ is the absolute path to _libs/lwjgl-2.9.3/natives/**operating system**_
+* and write this line to VM Options: `-Djava.library.path="path/to/natives"`, where _"path/to/natives"_ is the absolute path to _libs/lwjgl-2.9.3/native/**operating system**_
