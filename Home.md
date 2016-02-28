@@ -6,6 +6,5 @@
 * install it.
 
 **It is highly recommended to use an IDE.**
-* To set up Netbeans, click [here](https://github.com/large64/the-new-home/wiki/Netbeans).
-or
-* To set up IntelliJ, click [here](https://github.com/large64/the-new-home/wiki/IntelliJ).
+* To set up Netbeans, click [here](https://github.com/large64/the-new-home/wiki/Netbeans), or
+* to set up IntelliJ, click [here](https://github.com/large64/the-new-home/wiki/IntelliJ).
